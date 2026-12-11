@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "InvokeLabRuntime",
+      "Effect": "Allow",
+      "Action": [
+        "bedrock-agentcore:GetAgentRuntime",
+        "bedrock-agentcore:InvokeAgentRuntime",
+        "bedrock-agentcore:InvokeAgentRuntimeForUser"
+      ],
+      "Resource": [
+        "arn:aws:bedrock-agentcore:us-east-1:<account-id>:runtime/<runtime-id>",
+        "arn:aws:bedrock-agentcore:us-east-1:<account-id>:runtime/<runtime-id>/*"
+      ]
+    }
+  ]
+}

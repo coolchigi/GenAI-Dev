@@ -1,0 +1,8 @@
+# Keep local and account-specific files out of the image
+.git
+.DS_Store
+**/__pycache__
+**/.venv
+node_modules
+BedrockAgentCoreApp
+.env*

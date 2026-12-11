@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AssumeCdkRoles",
+      "Effect": "Allow",
+      "Action": "sts:AssumeRole",
+      "Resource": [
+        "arn:aws:iam::<account-id>:role/cdk-hnb659fds-deploy-role-<account-id>-us-east-1",
+        "arn:aws:iam::<account-id>:role/cdk-hnb659fds-file-publishing-role-<account-id>-us-east-1"
+      ]
+    },
+    {
+      "Sid": "ReadStacks",
+      "Effect": "Allow",
+      "Action": "cloudformation:DescribeStacks",
+      "Resource": [
+        "arn:aws:cloudformation:us-east-1:<account-id>:stack/CDKToolkit/*",
+        "arn:aws:cloudformation:us-east-1:<account-id>:stack/AgentCore-BedrockAgentCoreApp-default/*"
+      ]
+    }
+  ]
+}
